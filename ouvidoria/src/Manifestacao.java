@@ -143,6 +143,7 @@ public class Manifestacao {
                         for (Manifestacao manifestacao : listaManifestacoes) {
                             if (manifestacao.getProtocolo() == protocolo) {
                                 manifestacaoEncontrada = manifestacao;
+                                break;
                             }
                         }
                         if (manifestacaoEncontrada != null) {
@@ -160,9 +161,9 @@ public class Manifestacao {
                 case 5:
                     if (listaManifestacoes.isEmpty()) {
                         System.out.println("Não existem manifestações cadastradas! \n");
+                    } else {
+                        System.out.println("Número de manifestações: " + listaManifestacoes.size() + "\n");
                     }
-
-                    System.out.println("Número de manifestações: " + listaManifestacoes.size() + "\n");
                     break;
             }
         }
